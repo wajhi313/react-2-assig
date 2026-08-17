@@ -1,0 +1,20 @@
+.studentName{
+    font-size: 24px;
+}
+
+.course{
+    font-size: 18px;
+}
+
+.adult {
+  font-weight: bold;
+}
+
+.young {
+  font-style: italic;
+}
+
+.Expensive {
+  color: red;
+  font-weight: bold;
+}
